@@ -14,4 +14,4 @@ Editable version: https://drive.google.com/file/d/1Eakh0xv14SxFyLoEOe5iRzHCKMr7a
 Editable version - original: https://drive.google.com/file/d/1lRw98IQF1mE1vcaqRNcEmTLbzr0R6fOE/view?usp=sharing
 ![SecretAgency - original diagram](https://lh4.googleusercontent.com/dka_8DOnowCkpNoq0hixOMotWiafEIf7RScHE80UuUPOcchir7NcjVWr9K8Cg3lIzqOj1r_3BntKpeZB_8fN=w1920-h842-rw)
 Editable version - new: https://drive.google.com/file/d/1kP8hXg9VLQosTe4XuVkYirKhT-NbPV4A/view?usp=sharing
-![SecretAgency - new class diagram](https://lh5.googleusercontent.com/ZzkfRSOZ-DTA_v8GshdTkSCgr4mvG_FWOHSo55W1ySM4dThmpTR2OmDeSqZHeepgpZ8xzCWWXS7nZyzdxEXG=w1920-h842-rw)
+![SecretAgency - new class diagram](https://lh4.googleusercontent.com/gGHUVccizBwx-igdOMzUG_H5dY8cArwyjSzoL9q-HtmjOaleElF_An79D7BHLWO-nsbuSnOYQ3OtYLnHMDu_=w1920-h903-rw)
