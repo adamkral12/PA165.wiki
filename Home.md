@@ -12,4 +12,4 @@ Editable version: https://drive.google.com/file/d/1Eakh0xv14SxFyLoEOe5iRzHCKMr7a
 
 # Class diagrams
 Editable version - new: https://drive.google.com/file/d/1kP8hXg9VLQosTe4XuVkYirKhT-NbPV4A/view?usp=sharing
-![SecretAgency - new class diagram](https://lh4.googleusercontent.com/gGHUVccizBwx-igdOMzUG_H5dY8cArwyjSzoL9q-HtmjOaleElF_An79D7BHLWO-nsbuSnOYQ3OtYLnHMDu_=w1920-h903-rw)
+![SecretAgency - new class diagram](https://lh6.googleusercontent.com/kSdkCbeQs2_8fx6N8rRjptwcubnyWUgFZPIUcWrxgma-hSY89ge-cFqQm6v9PJUKe791odz9BB_fYuJSdwo7=w1920-h903-rw)
