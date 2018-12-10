@@ -5,7 +5,7 @@ application runs on http://localhost:8080/pa165/
 
 # Development
 ## Starting frontend
-cd Secret-agency-web/src/main/react && npm run start
+cd Secret-agency-web/src/main/react/secret-agency && npm run start
 
 the app should start on http://localhost:3000/
 
