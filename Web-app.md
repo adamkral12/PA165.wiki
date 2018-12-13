@@ -3,12 +3,18 @@ mvn clean install && cd Secret-agency-web && mvn spring-boot:run
 
 application runs on http://localhost:8080/pa165/
 
-##Authentication
+## Authentication
 There are 3 predefined users (agents) now. Their credentials and roles are the following:
-CodeName         Password                Role
-Bures            nikdyNeodstoupim        Admin
-007              Shaken,notStirred       User
-Ovar             putin                   User
+<table>
+  <thead>
+    <tr><th>CodeName</th><th>Password</th><th>Role</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Bures</td><td>nikdyNeodstoupim</td><td>Admin</td></tr>
+    <tr><td>007</td><td>Shaken,notStirred</td><td>User</td></tr>
+    <tr><td>Ovar</td><td>putin</td><td>User</td></tr>
+  </tbody>
+</table>
 
 # Development
 ## Starting frontend
