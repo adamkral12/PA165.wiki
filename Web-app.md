@@ -16,6 +16,9 @@ There are 3 predefined users (agents) now. Their credentials and roles are the f
   </tbody>
 </table>
 
+## Login
+curl -X POST -F 'username=Bures' -F 'password=nikdyNeodstoupim' http://localhost:8080/pa165/login
+
 # Development
 ## Starting frontend
 cd Secret-agency-web/src/main/react/secret-agency && npm install && npm run start
