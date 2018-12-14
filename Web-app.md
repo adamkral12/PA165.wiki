@@ -28,6 +28,34 @@ part `JSESSIONID=E95FD245A71BDEFAE0E9A269452557F5; Path=/pa165; HttpOnly` will b
 # Departments
 ## get all departments
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/`
+
+## get department by id
+`curl  --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/1`
+
+## create department
+`curl --cookie "{COOKIE_VALUE}" -X POST -i -H "Content-Type: application/json" --data \
+     '{ "city": "Ostrava", "country": "Czech Republic","longitude": 123213.32,"latitude": 123.231,"specialization": "ASSASSINATION"}'\
+     http://localhost:8080/pa165/rest/departments/`
+
+## update department specialization
+`curl --cookie "{COOKIE_VALUE}" -X PUT -i -H "Content-Type: application/json" --data \
+     '{ "departmentId":1 ,"specialization": "ASSASSINATION"}'\
+     http://localhost:8080/pa165/rest/departments/specializations/`
+
+## get all specializations
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/specializations`
+
+## get departments by specialization
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/specialization/ASSASSINATION`
+
+## get departments by city
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/city/Prague`
+
+## get departments by country
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/country/Czech%20Republic`
+
+## get departments by area
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/area/50.08804/14.4207/20`
 # Development
 ## Starting frontend
 cd Secret-agency-web/src/main/react/secret-agency && npm install && npm run start
