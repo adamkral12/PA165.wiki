@@ -92,7 +92,7 @@ You need to obtain JSESSIONID to test Rest api. How to do it is described in pre
 9. Get reports with mission result <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/missionResult/FAILED/`
 
-10. Ger reports with status <br>
+10. Get reports with status <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/reportStatus/NEW/`
 
 # Development
