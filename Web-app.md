@@ -29,35 +29,35 @@ part `JSESSIONID=E95FD245A71BDEFAE0E9A269452557F5; Path=/pa165; HttpOnly` will b
 You need to obtain JSESSIONID to test Rest api. How to do it is described in previous section.
 
 ## Departments
-### get all departments
+1. Get all departments <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/`
 
-### get department by id
+2. Get department by id <br>
 `curl  --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/1`
 
-### create department
+3. Create department <br>
 `curl --cookie "{COOKIE_VALUE}" -X POST -i -H "Content-Type: application/json" --data \
      '{ "city": "Ostrava", "country": "Czech Republic","longitude": 123213.32,"latitude": 123.231,"specialization": "ASSASSINATION"}'\
      http://localhost:8080/pa165/rest/departments/`
 
-### update department specialization
+4. Update department specialization <br>
 `curl --cookie "{COOKIE_VALUE}" -X PUT -i -H "Content-Type: application/json" --data \
      '{ "departmentId":1 ,"specialization": "ASSASSINATION"}'\
      http://localhost:8080/pa165/rest/departments/specializations/`
 
-### get all specializations
+5. Get all specializations <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/specializations`
 
-### get departments by specialization
+6. Get departments by specialization <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/specialization/ASSASSINATION`
 
-### get departments by city
+7. get departments by city <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/city/Prague`
 
-### get departments by country
+8. get departments by country <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/country/Czech%20Republic`
 
-### get departments by area
+9. get departments by area <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/area/50.08804/14.4207/20`
 
 ## Reports
