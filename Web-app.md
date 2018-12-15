@@ -77,17 +77,23 @@ You need to obtain JSESSIONID to test Rest api. How to do it is described in pre
      '{ "id": 1, "text": "The report I made before was full of bullshit"}'\
      http://localhost:8080/pa165/rest/reports/report/{id}`
 
-5. Delete report
+5. Delete report <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X PUT http://localhost:8080/pa165/rest/reports/report/1`
 
-6. Approve report
+6. Approve report <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X PUT http://localhost:8080/pa165/rest/reports/report/1/approve/`
 
-7. Deny report
+7. Deny report <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X PUT http://localhost:8080/pa165/rest/reports/report/1/deny/`
 
-8. Get reports from an interval
-`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/interval/2018-01-01/2018-12-12`
+8. Get reports from an interval <br>
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/interval/2018-01-01/2018-12-12/`
+
+9. Get reports with mission result <br>
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/missionResult/FAILED/`
+
+10. Ger reports with status <br>
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/reportStatus/NEW/`
 
 # Development
 ## Starting frontend
