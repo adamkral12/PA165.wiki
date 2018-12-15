@@ -65,7 +65,7 @@ You need to obtain JSESSIONID to test Rest api. How to do it is described in pre
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/`
 
 2. Get report by id <br>
-`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/report/{id}`
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/report/1`
 
 3. Create report <br>
 `curl --cookie "{COOKIE_VALUE}" -X POST -i -H "Content-Type: application/json" --data \
@@ -77,11 +77,23 @@ You need to obtain JSESSIONID to test Rest api. How to do it is described in pre
      '{ "id": 1, "text": "The report I made before was full of bullshit"}'\
      http://localhost:8080/pa165/rest/reports/report/{id}`
 
+5. Delete report
+`curl --cookie "{COOKIE_VALUE}" -i -X PUT http://localhost:8080/pa165/rest/reports/report/1`
+
+6. Approve report
+`curl --cookie "{COOKIE_VALUE}" -i -X PUT http://localhost:8080/pa165/rest/reports/report/1/approve/`
+
+7. Deny report
+`curl --cookie "{COOKIE_VALUE}" -i -X PUT http://localhost:8080/pa165/rest/reports/report/1/deny/`
+
+8. Get reports from an interval
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/interval/2018-01-01/2018-12-12`
+
 # Development
 ## Starting frontend
 cd Secret-agency-web/src/main/react/secret-agency && npm install && npm run start
 
 the app should start on http://localhost:3000/
 
-## Before you push, you need to build the app (if we don't figure out how to do it automaticly)
+## Before you push, you need to build the app (if we don't figure out how to do it automatically)
 npm run build
