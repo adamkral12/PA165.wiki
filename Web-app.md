@@ -40,24 +40,19 @@ You need to obtain JSESSIONID to test Rest api. How to do it is described in pre
      '{ "city": "Ostrava", "country": "Czech Republic","longitude": 123213.32,"latitude": 123.231,"specialization": "ASSASSINATION"}'\
      http://localhost:8080/pa165/rest/departments/`
 
-4. Update department specialization <br>
-`curl --cookie "{COOKIE_VALUE}" -X PUT -i -H "Content-Type: application/json" --data \
-     '{ "departmentId":1 ,"specialization": "ASSASSINATION"}'\
-     http://localhost:8080/pa165/rest/departments/specializations/`
-
-5. Get all specializations <br>
+4. Get all specializations <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/specializations`
 
-6. Get departments by specialization <br>
+5. Get departments by specialization <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/specialization/ASSASSINATION`
 
-7. get departments by city <br>
+6. get departments by city <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/city/Prague`
 
-8. get departments by country <br>
+7. get departments by country <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/country/Czech%20Republic`
 
-9. get departments by area <br>
+8. get departments by area <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/departments/area/50.08804/14.4207/20`
 
 ## Reports
