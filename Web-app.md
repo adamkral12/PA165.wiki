@@ -25,7 +25,7 @@ this should output something like `Set-Cookie: JSESSIONID=E95FD245A71BDEFAE0E9A2
 
 part `JSESSIONID=E95FD245A71BDEFAE0E9A269452557F5; Path=/pa165; HttpOnly` will be referenced as `{COOKIE_VALUE}` in the rest of curl commands
 
-# Testing REST
+# Testing API
 You need to obtain JSESSIONID to test Rest api. How to do it is described in previous section.
 
 ## Departments
