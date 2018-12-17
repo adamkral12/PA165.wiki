@@ -95,6 +95,19 @@ You need to obtain JSESSIONID to test Rest api. How to do it is described in pre
 10. Get reports with status <br>
 `curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/reports/reportStatus/NEW/`
 
+## Missions
+1. get all missions <br>
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/missions`
+
+2. get mission by id
+`curl --cookie "{COOKIE_VALUE}" -i -X GET http://localhost:8080/pa165/rest/missions/1`
+
+3. create mission
+`curl --cookie "{COOKIE_VALUE}" -X POST -i -H "Content-Type: application/json" --data '{ "latitude": "23.52", "longitude": "15.22", "missionType": "SABOTAGE", "started":"2013-02-11"}' http://localhost:8080/pa165/rest/missions`
+
+4. delete mission
+`curl --cookie "{COOKIE_VALUE}" -i -X DELETE http://localhost:8080/pa165/rest/missions/1`
+
 # Development
 ## Starting frontend
 cd Secret-agency-web/src/main/react/secret-agency && npm install && npm run start
